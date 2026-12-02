@@ -1,4 +1,8 @@
 {
-  "version": "1.5",
-  "apk": "https://benzanthonydp.github.io/patoadmin/patoadmin.apk"
+  "version": "1.6",
+  "apk": "https://benzanthonydp.github.io/patoadmin/patoadmin.apk",
+  "shellMin": 7,
+  "apkSha": "a0cd20095604bac8675765653313dadfff9cef3c25b5848436ed720c8fe27f36",
+  "ota": "https://benzanthonydp.github.io/patoadmin/pato.bin",
+  "otaSha": "d04275ada2dd0f0bf3d8f518ed91961108145288522c33c5c3717b2a7717446c"
 }
