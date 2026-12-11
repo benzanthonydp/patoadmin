@@ -1,5 +1,5 @@
 /* PatoAdmin Service Worker: network-first for version.json, cache-first for offline shell */
-const CACHE = "patoadmin-3.4-9cfbb45efc";
+const CACHE = "patoadmin-3.5-5ac28480a7";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
