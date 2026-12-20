@@ -1,8 +1,8 @@
 {
-  "version": "4.22",
+  "version": "4.23",
   "apk": "https://benzanthonydp.github.io/patoadmin/patoadmin.apk",
   "shellMin": 7,
-  "apkSha": "6bebb1ba9671fe1fe06e35e5b622046333e55bf606a2966b2b78665619535c9d",
+  "apkSha": "251f84a687a0b6217081649b0833929218201f61596812d939dc749e58e174b7",
   "ota": "https://benzanthonydp.github.io/patoadmin/pato.bin",
-  "otaSha": "b205b8ff8435ac6af228435cfe574f1e3d7ecdfe60b8684c5225198aac2a493d"
+  "otaSha": "18e1821c9994af2efb3d43e51d4e47a5bb1a8753c6db47802ba96d45c47db754"
 }
